@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">ZAK AI</string>
+    <string name="assistant_name">ZAK</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_zak_logo">ZAK AI emblem</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_admin_entry">Private Admin Access</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_mic_stage2">Voice interface preview</string>
+    <string name="cd_new_chat">Start new conversation</string>
+    <string name="cd_delete_conversation">Delete conversation</string>
+    <string name="cd_retry_message">Retry request</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_back">Navigate back</string>
+</resources>
